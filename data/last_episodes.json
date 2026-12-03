@@ -1,9 +1,9 @@
 {
   "lennys-podcast": {
-    "guid": "Hector Serrano.txt",
-    "title": "How a 19-year-old intern built the growth engine behind this $2B AI company | Hector Serrano",
-    "published_date": "2026-11-01T00:00:00",
-    "processed_at": "2026-11-04T15:03:16.715981"
+    "guid": "Eric Simons.txt",
+    "title": "Coding is solved\u2014now what do we do? | Simon Willison",
+    "published_date": "2026-11-29T00:00:00",
+    "processed_at": "2026-12-03T08:38:24.464100"
   },
   "sub-club": {
     "guid": "47524ea4-531c-4c8e-8436-223743b80ebe",
@@ -12,9 +12,9 @@
     "processed_at": "2026-11-25T17:47:06.570738"
   },
   "20vc": {
-    "guid": "0fddb141-5650-458f-80cc-4d697b92249d",
-    "title": "20VC: Nvidia Without Jensen: Is Anthropic the Real Winner? | \"Fire the Bankers\": Why Most VCs Won't Survive AI | Why the Inference Layer is Uninvestable and Tranched Rounds Should Be Banned with Anjney Midha",
-    "published_date": "2026-11-23T07:07:00",
-    "processed_at": "2026-11-25T17:50:43.033056"
+    "guid": "b9b59af0-549b-4dbc-8bc4-1adc1f7f419f",
+    "title": "20VC: Leopold's $1 Trillion AI Revenue Prediction | OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20 Billion New Fund | Why YC is the Rolex of Startups",
+    "published_date": "2026-12-03T07:07:00",
+    "processed_at": "2026-12-03T08:46:42.796067"
   }
 }
