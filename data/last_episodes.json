@@ -1,20 +1,20 @@
 {
   "lennys-podcast": {
-    "guid": "Eric Simons.txt",
-    "title": "Coding is solved\u2014now what do we do? | Simon Willison",
-    "published_date": "2026-11-29T00:00:00",
-    "processed_at": "2026-12-03T08:38:24.464100"
+    "guid": "Matthew Dicks.txt",
+    "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+    "published_date": "2026-12-22T00:00:00",
+    "processed_at": "2026-12-23T14:39:02.719795"
   },
   "sub-club": {
-    "guid": "c371d2ce-8474-4fe4-b792-4f185f83d9a3",
-    "title": "How this $500k/month app makes UGC go viral on repeat - Phillip Fernandez, Minutes",
-    "published_date": "2026-12-09T09:00:00",
-    "processed_at": "2026-12-09T22:01:38.357925"
+    "guid": "11c3b28f-6382-4862-80d4-39f1ecc59391",
+    "title": "Why this $1M app wants to go free - Koby Conrad, Sunflower",
+    "published_date": "2026-12-23T14:00:00",
+    "processed_at": "2026-12-23T14:39:19.758258"
   },
   "20vc": {
-    "guid": "25c7b223-7e83-4314-90d8-bb12859bbcd3",
-    "title": "20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund | Why Tripling Revenue Is No Longer Enough | Why Tranched Rounds are a Ponzi Scheme | Are Moats Dead in AI & Is Kingmaking Real with Peter Specht",
-    "published_date": "2026-12-14T07:07:00",
-    "processed_at": "2026-12-16T17:50:02.017268"
+    "guid": "0d341d83-e5df-4df9-9649-867477e0830b",
+    "title": "20VC: The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback & Biggest Surprise of the Year",
+    "published_date": "2026-12-22T07:07:00",
+    "processed_at": "2026-12-23T14:43:01.112822"
   }
 }
